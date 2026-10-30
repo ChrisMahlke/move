@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#191c22">
+  <script>
+    // The theme picked with the switcher, applied before the page draws.
+    try {
+      var theme = localStorage.getItem("theme");
+      if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+    } catch (error) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..900&display=swap">
+  <title>Move License</title>
+  <meta name="description" content="Copyright, licenses and credits for Move.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <script src="../theme.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../icon.png" alt=""><span>Move<em>.</em></span></a>
+      <nav class="nav" aria-label="Pages">
+        <a href="../">About</a>
+        <a href="../support/">Support</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="./" aria-current="page">License</a>
+      </nav>
+      <span class="store">App Store · Soon</span>
+      <button class="theme" type="button" hidden><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article class="doc">
+      <p class="tag">License // Copyright &amp; credits</p>
+      <h1>License</h1>
+      <p class="kicker">Copyright and credits</p>
+
+      <div class="callout">
+        <p class="lede">Move is © 2026 Chris Mahlke. All rights reserved.</p>
+        <p>The app and its source code aren't offered under an open-source license, so no permission is given to copy, modify or redistribute them.</p>
+      </div>
+
+      <h2>Readings</h2>
+      <p>Steps, distance, flights, energy and workouts come from Apple Health and from the iPhone's motion coprocessor, with your permission, through Apple's HealthKit and Core Motion frameworks.</p>
+
+      <h2>Maps</h2>
+      <p>The map behind Where you walked comes from Apple Maps, through Apple's MapKit. The Legal link on the map in the app lists Apple's data providers.</p>
+
+      <h2>The sun</h2>
+      <p>Sunrise, sunset, twilight and the sun's height are computed on the device with the solar position equations published by the U.S. National Oceanic and Atmospheric Administration's Global Monitoring Laboratory, which are in the public domain.</p>
+
+      <h2>Typography</h2>
+      <p>The app is set in SF Pro, Apple's system typeface, under Apple's license for its platforms.</p>
+
+      <h2>This website</h2>
+      <p>Set in <a href="https://fonts.google.com/specimen/Google+Sans+Flex">Google Sans Flex</a>, designed by Google and licensed under the <a href="https://openfontlicense.org/">SIL Open Font License</a>.</p>
+    </article>
+  </main>
+
+  <div class="wrap">
+    <footer class="site-footer">
+      <p><span class="mark">Move<em>.</em></span><span aria-hidden="true">·</span><span>© 2026 Chris Mahlke</span></p>
+      <nav aria-label="Footer">
+        <a href="../">About</a>
+        <a href="../support/">Support</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="./">License</a>
+        <span class="store-link">App Store · Soon</span>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>

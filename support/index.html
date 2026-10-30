@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#191c22">
+  <script>
+    // The theme picked with the switcher, applied before the page draws.
+    try {
+      var theme = localStorage.getItem("theme");
+      if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+    } catch (error) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..900&display=swap">
+  <title>Move Support</title>
+  <meta name="description" content="Help with Move, and how to get in touch.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <script src="../theme.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../icon.png" alt=""><span>Move<em>.</em></span></a>
+      <nav class="nav" aria-label="Pages">
+        <a href="../">About</a>
+        <a href="./" aria-current="page">Support</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../license/">License</a>
+      </nav>
+      <span class="store">App Store · Soon</span>
+      <button class="theme" type="button" hidden><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article class="doc">
+      <p class="tag">Support // Help &amp; inquiries</p>
+      <h1>Support</h1>
+      <p class="kicker">Questions, problems and ideas</p>
+
+      <div class="callout">
+        <p class="lede">To report a problem or suggest something, <a href="https://github.com/ChrisMahlke/move/issues">open an issue on GitHub</a> or email <a href="mailto:cmahlke@gmail.com?subject=Move%20support">cmahlke@gmail.com</a>. I read everything.</p>
+        <p>It helps to include your iPhone or Apple Watch model, its iOS or watchOS version, which range you were looking at, and what you expected to see.</p>
+      </div>
+
+      <h2>Requirements</h2>
+      <ul class="rows">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg><span>iPhone with iOS 17 or later</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="6" width="11" height="12" rx="2.5"/><path d="M9 6V3h6v3M9 18v3h6v-3M17.5 10.5h1.5v3h-1.5"/></svg><span>Apple Watch with watchOS 10 or later, for the watch app and its complication (optional)</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 8a4.3 4.3 0 0 1 7.5 2.5c0 5.4-7.5 10-7.5 10z"/></svg><span>Apple Health access to read steps, distance, flights, energy and workouts (optional; the phone's own pedometer can stand in for today)</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="4"/><path d="M3 19h18M12 3v2.5M4.6 6.6l1.8 1.8M19.4 6.6l-1.8 1.8M2.5 13H5M19 13h2.5"/></svg><span>Location access while using the app, so the dial knows sunrise and sunset where you are (optional)</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4" r="1.6"/><path d="M10 21l2-6M14 21l-1.5-5-2.5-2 1-5 3 1 2 3M9 12l1-4 3-1"/></svg><span>Motion &amp; Fitness access for live steps, mile alerts and the walk on the Lock Screen (optional)</span></li>
+      </ul>
+
+      <h2>Common questions</h2>
+      <p><strong>How do I connect Apple Health?</strong> Tap Connect Health when the app first opens, or choose Review Health access from the menu at the foot of the page, and allow the movement types you want read. Move reads only; it never writes to Health. To change what it may read later, open the Health app, tap your picture, then Apps, then Move.</p>
+      <p><strong>The dial has only a few bars, or one bar an hour.</strong> Each bar is two minutes of movement. Health gives that detail when an iPhone or Apple Watch has been counting; a day Health knows only by the hour draws one bar an hour, and a day with nothing recorded draws none. Connecting Health, or enabling live phone tracking from the footer menu, fills in today as it happens.</p>
+      <p><strong>How do I look closer at the dial?</strong> Pinch it. The bars magnify under your fingers, up to six times, and you can drag to look around. Double-tap a stretch of the day to bring it to the middle, and double-tap again for the whole day. The hour numbers stay the same size so you always know where you are.</p>
+      <p><strong>How do I see an earlier day?</strong> Tap the arrows either side of the day's name under the dial. Hold an arrow to scrub through the days. The dial draws that day's bars and that day's sun, and the words beneath say how it ended.</p>
+      <p><strong>How do I switch between steps and distance?</strong> Tap the total above the dial. It turns to miles, then kilometres, then back to steps, and the goal follows. The watch does the same.</p>
+      <p><strong>How do I set a goal?</strong> Choose Daily goals from the footer menu: one target per measure, in the unit shown. The defaults are 10,000 steps, 5 km on foot, 10 flights and 500 kcal. Clearing a field turns that goal off. A gold notch stands on the dial where the day met the goal, and the week and month count the days that did.</p>
+      <p><strong>The daylight ring is grey, or sunrise is wrong.</strong> The ring is colored from sunrise and sunset computed on your phone for roughly where you are. Allow location "While Using the App" for Move in the Settings app. Move keeps only a coarse place, rounded to about five kilometres, and no weather service is used.</p>
+      <p><strong>What do the week, the month and the year show?</strong> The week is seven horizons, a day to a row: each day's bars under the arc of its sun, with the goal lines across them. The month is its weeks, and the year its twelve months, drawn the same way. Tap a row to read that day, week or month in the total above, and Open day in the footer turns to that day's dial. The watch shows the same seven rows a turn of the crown away.</p>
+      <p><strong>Where you walked shows no path.</strong> Paths are recorded only on days the app was opened, with Path recording's Detail set to something other than Off. Keep recording in the background, on by default, lets a walk with the phone in a pocket be mapped. Open Path recording from the map to change these, to see how much is stored, or to delete every path.</p>
+      <p><strong>How do I get an alert at every mile?</strong> Choose Alert every mile (or kilometre, following your unit) from the footer menu, and allow notifications. Alerts and Lock Screen also offers Walk on the Lock Screen, a Live Activity that shows the walk in progress. Both use the phone's pedometer, so they need Motion &amp; Fitness access and an iPhone with a motion coprocessor; Live Activities are allowed per app in the Settings app.</p>
+      <p><strong>How does the Apple Watch app work?</strong> It installs with the phone app and asks for Health access the first time it opens. It reads the watch's own Health store and draws today on the dial, with the week a turn of the crown away. Your goals, unit, chosen measure and place come across from the phone; nothing goes back. Today's steps are also a complication for the watch face.</p>
+      <p><strong>How do I add the steps widget?</strong> Touch and hold your Lock Screen, choose Customize, then Lock Screen, tap the widget area and pick Move, Today's Steps. It comes in circular, rectangular and inline shapes, and a tap opens the dashboard.</p>
+      <p><strong>How do I see every gesture?</strong> Choose Gestures from the footer menu. It lists them all: tap the total, pinch the dial, swipe between ranges, tap a row, hold an arrow, pull down to refresh.</p>
+      <p><strong>What is the Apple Health import?</strong> Choose Apple Health import from the footer menu for a private copy of your whole Health history, drawn as charts, with the records you choose in Apple's permission screens. It stays on your phone; Delete imported data in its menu removes it.</p>
+      <p><strong>Does Move follow Reduce Motion?</strong> Yes. With Reduce Motion on, the bars, the sun and the week's ground appear without their sweeps, and the dial's zoom snaps without a spring.</p>
+      <p><strong>How do I switch between dark and light?</strong> Appearance, in the footer menu: System, Light or Dark.</p>
+      <p><strong>Which languages does Move speak?</strong> English. Numbers, dates and distances are written the way your region writes them, and distance follows the unit Health prefers, miles or kilometres.</p>
+    </article>
+  </main>
+
+  <div class="wrap">
+    <footer class="site-footer">
+      <p><span class="mark">Move<em>.</em></span><span aria-hidden="true">·</span><span>© 2026 Chris Mahlke</span></p>
+      <nav aria-label="Footer">
+        <a href="../">About</a>
+        <a href="./">Support</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../license/">License</a>
+        <span class="store-link">App Store · Soon</span>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>

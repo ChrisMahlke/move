@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#191c22">
+  <script>
+    // The theme picked with the switcher, applied before the page draws.
+    try {
+      var theme = localStorage.getItem("theme");
+      if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+    } catch (error) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..900&display=swap">
+  <title>Move</title>
+  <meta name="description" content="Your day's movement on one dial, lit by the sun: steps, distance, flights and workouts from Apple Health, for iPhone and Apple Watch.">
+  <meta property="og:title" content="Move">
+  <meta property="og:description" content="Your day's movement on one dial, lit by the sun: steps, distance, flights and workouts from Apple Health, for iPhone and Apple Watch.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script src="theme.js" defer></script>
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="icon.png" alt=""><span>Move<em>.</em></span></a>
+      <nav class="nav" aria-label="Pages">
+        <a href="./" aria-current="page">About</a>
+        <a href="support/">Support</a>
+        <a href="privacy/">Privacy</a>
+        <a href="license/">License</a>
+      </nav>
+      <span class="store">App Store · Soon</span>
+      <button class="theme" type="button" hidden><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div class="hero-rail" aria-hidden="true">
+        <div class="index-card"><b>01</b><span>/ 04</span></div>
+        <div class="vertical">Apple Health // iOS &amp; watchOS</div>
+        <div class="year">2026</div>
+      </div>
+
+      <div class="hero-body">
+        <p class="meta-row">
+          <span><b>Steps &amp; distance</b> · Read on a dial</span>
+          <span class="aside">iPhone · Apple Watch · Lock Screen</span>
+        </p>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-id">
+              <img src="icon.png" alt="Move icon">
+              <div>
+                <span class="store">Coming soon to the App Store</span>
+                <p class="platforms">iPhone · Apple Watch · iOS 17 or later</p>
+              </div>
+            </div>
+
+            <h1 class="display">Your day, <span>on one dial.</span></h1>
+
+            <p class="lede">Move draws the day's steps, distance, flights and workouts from Apple Health on a dial lit by the sun, for iPhone and Apple Watch.</p>
+            <p class="sub">A bar for every two minutes rises around the hub as you move. Pinch to look closer, step back through earlier days, and read the week a day to a row. No account, no ads, no tracking.</p>
+
+            <div class="actions">
+              <a class="btn btn-primary" href="#screenshots">See screenshots <span aria-hidden="true">↓</span></a>
+              <a class="btn btn-ghost" href="support/">Get support <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <figure class="hero-card">
+            <img src="screenshots/iphone/today.jpg" width="639" height="1388" fetchpriority="high" alt="The day dial on iPhone: 7,215 steps, a daylight ring from indigo night through coral dawn to gold, the sun's bead at mid-morning, and the morning's two-minute bars rising inside the ring">
+            <figcaption>
+              <div>
+                <div class="place">Today</div>
+                <div class="title">The day dial, mid-morning</div>
+              </div>
+              <div class="figure"><b>7,215 steps</b><span>Steps · 1,000 a ring</span></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="tag">02 // About Move</p>
+
+      <div class="about-grid">
+        <div>
+          <h2>A compass <span>for the day's walking.</span></h2>
+          <p>Move takes the movement your iPhone and Apple Watch already count and draws it as one picture: a dial with a bar for every two minutes from midnight clockwise, a daylight ring colored by the sun's height, a bead where the sun is now, and a gold notch where the day met its goal.</p>
+          <p class="fine">Steps, distance, flights, energy and workouts come from Apple Health, or from the phone's own pedometer. Sunrise and sunset are computed on the device from a coarse place, with no weather service. Everything is drawn by hand in SwiftUI, with no charting library.</p>
+        </div>
+
+        <div>
+          <h3 class="label">What it does</h3>
+          <ol class="capabilities">
+            <li>Draws today as a dial, a bar for every two minutes, on a ring that follows the sun</li>
+            <li>Magnifies the dial under a pinch, up to six times, with every bar readable</li>
+            <li>Steps back through earlier days, each with its own bars and its own sun</li>
+            <li>Reads the week as seven horizons, a day to a row, then the month and the year the same way</li>
+            <li>Writes the day in words: what is left to the goal, the pace, the busiest hour, how it compares with last week</li>
+            <li>Keeps a daily goal for steps, distance, flights and energy, and counts the days that met it</li>
+            <li>Maps where you walked, a day at a time, with a bead at every mile</li>
+            <li>Shows today's steps on the Lock Screen and the watch face, follows a walk as a Live Activity, and can say when you pass a mile</li>
+          </ol>
+        </div>
+
+        <div class="visual">
+          <div>
+            <h3 class="label quiet">Pinch to look closer</h3>
+            <figure class="tile"><img src="screenshots/iphone/magnified.jpg" width="639" height="1388" loading="lazy" alt="The dial magnified three times: the morning's two-minute bars spread wide beside the daylight ring, with the hours 5, 6 and 7 marked at a steady size"></figure>
+            <p class="note">Magnified 3×: a bar for every two minutes, the hour numbers at a steady size.</p>
+          </div>
+          <p class="stamp">Readings stay on your devices</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="gallery-head">
+        <div>
+          <p class="tag">03 // Screenshots</p>
+          <h2>On iPhone and Apple Watch</h2>
+        </div>
+        <p>Select a screenshot to see it larger.</p>
+      </div>
+
+      <div class="device">
+        <div class="device-head"><h3>iPhone</h3><span>6 screens · iOS 17 or later</span></div>
+        <ul class="shots phone">
+          <li><a class="shot" href="screenshots/iphone/today.jpg">
+            <span class="shot-head"><b>01</b><span>Today</span></span>
+            <span class="frame"><img src="screenshots/iphone/today.jpg" width="639" height="1388" alt="The day dial with 7,215 steps above it, the sun's bead on the daylight ring at mid-morning, and the morning's bars inside"></span>
+            <span class="shot-caption">The day dial</span>
+            <span class="shot-sub">7,215 steps by mid-morning</span>
+          </a></li>
+          <li><a class="shot" href="screenshots/iphone/magnified.jpg">
+            <span class="shot-head"><b>02</b><span>Today · Pinched</span></span>
+            <span class="frame"><img src="screenshots/iphone/magnified.jpg" width="639" height="1388" alt="The dial magnified three times around 6 AM, the two-minute bars spread wide beside the ring"></span>
+            <span class="shot-caption">Magnified</span>
+            <span class="shot-sub">Every two minutes, readable</span>
+          </a></li>
+          <li><a class="shot" href="screenshots/iphone/week.jpg">
+            <span class="shot-head"><b>03</b><span>This week</span></span>
+            <span class="frame"><img src="screenshots/iphone/week.jpg" width="639" height="1388" alt="The week as seven rows, Sunday to Saturday, each day's bars under the arc of its sun, with 41,459 steps above"></span>
+            <span class="shot-caption">The week</span>
+            <span class="shot-sub">41,459 steps, a day to a row</span>
+          </a></li>
+          <li><a class="shot" href="screenshots/iphone/week-day.jpg">
+            <span class="shot-head"><b>04</b><span>This week · Monday</span></span>
+            <span class="frame"><img src="screenshots/iphone/week-day.jpg" width="639" height="1388" alt="Monday selected in the week, its 9,286 steps above and Open Mon, Oct 26 offered in the footer"></span>
+            <span class="shot-caption">A day selected</span>
+            <span class="shot-sub">9,286 steps · open its dial</span>
+          </a></li>
+          <li><a class="shot" href="screenshots/iphone/month.jpg">
+            <span class="shot-head"><b>05</b><span>October</span></span>
+            <span class="frame"><img src="screenshots/iphone/month.jpg" width="639" height="1388" loading="lazy" alt="October as five weeks, a row each, with 209,652 steps above"></span>
+            <span class="shot-caption">The month</span>
+            <span class="shot-sub">209,652 steps in five weeks</span>
+          </a></li>
+          <li><a class="shot" href="screenshots/iphone/year.jpg">
+            <span class="shot-head"><b>06</b><span>2026 · May</span></span>
+            <span class="frame"><img src="screenshots/iphone/year.jpg" width="639" height="1388" loading="lazy" alt="The year as twelve small months in a grid, May selected and Open May 2026 offered in the footer"></span>
+            <span class="shot-caption">The year</span>
+            <span class="shot-sub">Twelve months, one selected</span>
+          </a></li>
+        </ul>
+      </div>
+
+      <div class="device">
+        <div class="device-head"><h3>Apple Watch</h3><span>2 screens · watchOS 10 or later</span></div>
+        <ul class="shots watch">
+          <li><a class="shot" href="screenshots/watch/today-week-miles.jpg">
+            <span class="shot-head"><b>07</b><span>Today and the week</span></span>
+            <span class="frame"><img src="screenshots/watch/today-week-miles.jpg" width="1500" height="1000" loading="lazy" alt="Three Apple Watch screens: today on the dial with 7,167 steps, the week as seven rows with 30,612 steps, and the dial again reading 5.11 miles with the goal met"></span>
+            <span class="shot-caption">The same dial, on the wrist</span>
+            <span class="shot-sub">Today, the week, and a tap to miles</span>
+          </a></li>
+          <li><a class="shot" href="screenshots/watch/three-sizes.jpg">
+            <span class="shot-head"><b>08</b><span>42, 46 and 49 mm</span></span>
+            <span class="frame"><img src="screenshots/watch/three-sizes.jpg" width="1500" height="1000" loading="lazy" alt="The watch dial at three case sizes, 42, 46 and 49 millimetres, each reading 7,167 steps"></span>
+            <span class="shot-caption">Every case size</span>
+            <span class="shot-sub">The dial fits each one</span>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section end" id="platforms">
+      <p class="tag">04 // Platforms &amp; languages</p>
+
+      <div class="split">
+        <div>
+          <h2 class="col-head">Supported platforms</h2>
+          <ul class="rows">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg><span><strong>iPhone</strong><small>iOS 17 or later</small></span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="6" width="11" height="12" rx="2.5"/><path d="M9 6V3h6v3M9 18v3h6v-3M17.5 10.5h1.5v3h-1.5"/></svg><span><strong>Apple Watch</strong><small>watchOS 10 or later, with today's dial, the week, and a steps complication</small></span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span><strong>Lock Screen</strong><small>A Today's Steps widget, a walk in progress as a Live Activity, and an alert at every mile</small></span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg><span><strong>No account, no ads, no tracking</strong><small>Your readings and your paths stay on your devices</small></span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="col-head">Language</h2>
+          <ul class="languages">
+            <li><span class="code" aria-hidden="true">EN</span><span><span class="name">English</span></span></li>
+          </ul>
+          <p class="note">Move is in English. Numbers and dates are written the way your region writes them, and distance follows the unit Health prefers, miles or kilometres.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="wrap">
+    <footer class="site-footer">
+      <p><span class="mark">Move<em>.</em></span><span aria-hidden="true">·</span><span>© 2026 Chris Mahlke</span></p>
+      <nav aria-label="Footer">
+        <a href="./">About</a>
+        <a href="support/">Support</a>
+        <a href="privacy/">Privacy</a>
+        <a href="license/">License</a>
+        <span class="store-link">App Store · Soon</span>
+      </nav>
+    </footer>
+  </div>
+
+  <dialog class="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-panel">
+      <div class="lb-bar lb-top">
+        <p><span class="lb-title" id="lightbox-title"></span><span class="lb-count"></span></p>
+        <button class="lb-close" type="button" autofocus>Close <span aria-hidden="true">✕</span></button>
+      </div>
+      <figure class="lb-figure"><img alt=""></figure>
+      <div class="lb-bar lb-bottom">
+        <button class="lb-nav" type="button" data-step="-1"><span aria-hidden="true">←</span> Prev</button>
+        <span class="lb-sub"></span>
+        <button class="lb-nav" type="button" data-step="1">Next <span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

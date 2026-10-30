@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#191c22">
+  <script>
+    // The theme picked with the switcher, applied before the page draws.
+    try {
+      var theme = localStorage.getItem("theme");
+      if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+    } catch (error) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..900&display=swap">
+  <title>Move Privacy Policy</title>
+  <meta name="description" content="What Move does with information on your iPhone and Apple Watch.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <script src="../theme.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../icon.png" alt=""><span>Move<em>.</em></span></a>
+      <nav class="nav" aria-label="Pages">
+        <a href="../">About</a>
+        <a href="../support/">Support</a>
+        <a href="./" aria-current="page">Privacy</a>
+        <a href="../license/">License</a>
+      </nav>
+      <span class="store">App Store · Soon</span>
+      <button class="theme" type="button" hidden><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article class="doc">
+      <p class="tag">Privacy // Policy</p>
+      <h1>Privacy Policy</h1>
+      <p class="kicker">Effective 30 October 2026</p>
+
+      <div class="callout">
+        <p class="lede">Move is made by Chris Mahlke. This policy explains what Move does with information on your iPhone and Apple Watch.</p>
+        <p>The short version: Move has no accounts, no ads, no analytics and no server of its own, and I never receive any information about you. Your Health readings, your location and your recorded paths stay on your devices. The only thing that leaves them is a request to Apple for the map behind Where you walked.</p>
+      </div>
+
+      <h2>What Move uses, and where it stays</h2>
+      <p><strong>Apple Health.</strong> If you allow it, Move reads your steps, walking and running distance, cycling distance, flights climbed, active energy and workouts from Apple Health, to draw the dial, the week, the month and the year. Access is read-only: Move never writes to Health. The Apple Watch app reads the watch's own Health store in the same way. Readings are kept in memory and in a small cache on the device, and never leave it.</p>
+      <p><strong>The Apple Health import.</strong> If you choose Apple Health import, Move copies the Health records you allow in Apple's permission screens into a private archive on your phone, so it can draw your history as charts. The archive is kept in the app's own storage with complete file protection, is excluded from backups, and is never uploaded anywhere. Delete imported data removes it, as does deleting the app.</p>
+      <p><strong>Your location.</strong> If you allow it, Move uses your location while the app is open to work out sunrise, sunset and the sun's height, which color the dial's daylight ring. It keeps only a coarse place, rounded to about five kilometres, so the ring is right the next time the app opens. No weather or sun service is used; the sun's path is computed on your phone.</p>
+      <p><strong>Recording a path.</strong> If Path recording is on, Move keeps receiving your location as you move, including with the screen off or another app open when Keep recording in the background is on, and saves each day's path as a file on your phone. The files are protected until the first unlock after a restart, excluded from backups, pruned after the time you choose, and never sent anywhere. Path recording shows how much is stored and can delete every path. If you turn background recording back on after turning it off, Move asks for Always location access so iOS can resume recording; you can decline and record only while the app is on screen.</p>
+      <p><strong>Motion &amp; Fitness.</strong> If you enable live phone tracking, mile alerts or the walk on the Lock Screen, Move reads today's steps, distance and flights, and whether you are walking, running, cycling or still, from the phone's motion coprocessor. These readings stay in memory, apart from the hours already finished, which are cached on the device so earlier hours draw at once.</p>
+      <p><strong>Notifications and the Lock Screen.</strong> Mile alerts and the walk on the Lock Screen are posted by the app on your phone. Move uses no push notifications and no server.</p>
+      <p><strong>Widgets and the watch face.</strong> Today's step count, your step goal and the time of the last reading are shared with Move's Lock Screen widget, and on the watch with its complication, through a container on the same device. Nothing else is shared with them.</p>
+      <p><strong>Apple Watch.</strong> The phone sends the watch your daily goals, your distance unit, the measure the total shows and the coarse place for the daylight ring, over Apple's WatchConnectivity link between the two devices. Nothing travels the other way, and no Health records cross between them.</p>
+      <p><strong>Settings.</strong> Your goals, units, appearance, the range you left the app on and the other settings are saved on your device only.</p>
+
+      <h2>Information that leaves your device</h2>
+      <p><strong>Maps (Apple).</strong> Where you walked draws its map with Apple's MapKit, which loads map data for the area on screen from Apple. Like any map, Apple receives your device's IP address and the area requested; your recorded path is drawn on your phone and is not sent. Apple handles these requests under the <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps privacy notice</a> and <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+      <p>Nothing else leaves your device. Move contains no third-party analytics, advertising or tracking code, uses no third-party code that collects data, and does not share or sell any information.</p>
+
+      <h2>Children</h2>
+      <p>Move doesn't knowingly collect personal information from anyone, including children.</p>
+
+      <h2>Deleting your information</h2>
+      <p>Everything Move stores is on your devices. Path recording deletes recorded paths, Delete imported data removes the Health import, and deleting the app removes everything else, along with its widget. Health keeps its own records; what Move may read is changed in the Health app, under your picture, then Apps, then Move. You can also turn off location and Motion &amp; Fitness access at any time in the Settings app.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy: email <a href="mailto:cmahlke@gmail.com?subject=Move%20privacy">cmahlke@gmail.com</a>.</p>
+    </article>
+  </main>
+
+  <div class="wrap">
+    <footer class="site-footer">
+      <p><span class="mark">Move<em>.</em></span><span aria-hidden="true">·</span><span>© 2026 Chris Mahlke</span></p>
+      <nav aria-label="Footer">
+        <a href="../">About</a>
+        <a href="../support/">Support</a>
+        <a href="./">Privacy</a>
+        <a href="../license/">License</a>
+        <span class="store-link">App Store · Soon</span>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
