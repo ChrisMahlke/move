@@ -477,7 +477,7 @@ a.store:hover { border-color: var(--accent-hover); background: var(--accent-hove
   height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: 50% 100%;
+  object-position: 50% 14%;
   border-radius: 8px;
 }
 .visual .note { margin: 0; color: var(--status); font: 400 11px/1.6 var(--mono); }
