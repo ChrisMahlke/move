@@ -12,9 +12,6 @@
       if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
     } catch (error) {}
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..900&display=swap">
   <title>Move Privacy Policy</title>
   <meta name="description" content="What Move does with information on your iPhone and Apple Watch.">
   <link rel="stylesheet" href="../style.css">
@@ -34,7 +31,7 @@
         <a href="./" aria-current="page">Privacy</a>
         <a href="../license/">License</a>
       </nav>
-      <span class="store">App Store · Soon</span>
+      <span class="store">Coming soon to the App Store</span>
       <button class="theme" type="button" hidden><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
     </div>
   </header>
@@ -43,39 +40,49 @@
     <article class="doc">
       <p class="tag">Privacy // Policy</p>
       <h1>Privacy Policy</h1>
-      <p class="kicker">Effective 30 October 2026</p>
+      <p class="kicker">Effective 5 December 2026</p>
 
       <div class="callout">
         <p class="lede">Move is made by Chris Mahlke. This policy explains what Move does with information on your iPhone and Apple Watch.</p>
-        <p>The short version: Move has no accounts, no ads, no analytics and no server of its own, and I never receive any information about you. Your Health readings, your location and your recorded paths stay on your devices. The only thing that leaves them is a request to Apple for the map behind Where you walked.</p>
+        <p>The short version: Move has no account, no server, no ads and no analytics, and makes no internet connections of its own, so I never receive any information about you. Your Health readings and your location stay on your devices. The only thing that travels is your goals, a few settings and a rough location, from your iPhone to your own Apple Watch.</p>
       </div>
 
-      <h2>What Move uses, and where it stays</h2>
-      <p><strong>Apple Health.</strong> If you allow it, Move reads your steps, walking and running distance, cycling distance, flights climbed, active energy and workouts from Apple Health, to draw the dial, the week, the month and the year. Access is read-only: Move never writes to Health. The Apple Watch app reads the watch's own Health store in the same way. Readings are kept in memory and in a small cache on the device, and never leave it.</p>
-      <p><strong>The Apple Health import.</strong> If you choose Apple Health import, Move copies the Health records you allow in Apple's permission screens into a private archive on your phone, so it can draw your history as charts. The archive is kept in the app's own storage with complete file protection, is excluded from backups, and is never uploaded anywhere. Delete imported data removes it, as does deleting the app.</p>
-      <p><strong>Your location.</strong> If you allow it, Move uses your location while the app is open to work out sunrise, sunset and the sun's height, which color the dial's daylight ring. It keeps only a coarse place, rounded to about five kilometres, so the ring is right the next time the app opens. No weather or sun service is used; the sun's path is computed on your phone.</p>
-      <p><strong>Recording a path.</strong> If Path recording is on, Move keeps receiving your location as you move, including with the screen off or another app open when Keep recording in the background is on, and saves each day's path as a file on your phone. The files are protected until the first unlock after a restart, excluded from backups, pruned after the time you choose, and never sent anywhere. Path recording shows how much is stored and can delete every path. If you turn background recording back on after turning it off, Move asks for Always location access so iOS can resume recording; you can decline and record only while the app is on screen.</p>
-      <p><strong>Motion &amp; Fitness.</strong> If you enable live phone tracking, mile alerts or the walk on the Lock Screen, Move reads today's steps, distance and flights, and whether you are walking, running, cycling or still, from the phone's motion coprocessor. These readings stay in memory, apart from the hours already finished, which are cached on the device so earlier hours draw at once.</p>
-      <p><strong>Notifications and the Lock Screen.</strong> Mile alerts and the walk on the Lock Screen are posted by the app on your phone. Move uses no push notifications and no server.</p>
-      <p><strong>Widgets and the watch face.</strong> Today's step count, your step goal and the time of the last reading are shared with Move's Lock Screen widget, and on the watch with its complication, through a container on the same device. Nothing else is shared with them.</p>
-      <p><strong>Apple Watch.</strong> The phone sends the watch your daily goals, your distance unit, the measure the total shows and the coarse place for the daylight ring, over Apple's WatchConnectivity link between the two devices. Nothing travels the other way, and no Health records cross between them.</p>
-      <p><strong>Settings.</strong> Your goals, units, appearance, the range you left the app on and the other settings are saved on your device only.</p>
+      <h2>What Move stores, and where</h2>
+      <p><strong>Health readings.</strong> What Move reads from Apple Health is kept in memory while the app runs. It isn't saved.</p>
+      <p><strong>Settings.</strong> Your goals, distance unit, appearance and similar choices are saved in the app's storage on your iPhone. The watch keeps the goals, unit and measure it gets from the phone.</p>
+      <p><strong>Rough location.</strong> Move keeps only a rough location, rounded to about 5 km, on your iPhone and watch, so the daylight ring is right the next time it opens.</p>
+      <p><strong>Today's steps for the widget.</strong> Today's step count and the time it was read are saved in a small file that Move's Lock Screen widget can read. On the watch, the same file also holds your step goal for the complication. The file is excluded from backups. To keep it current, iOS may wake Move in the background when your step count changes.</p>
+      <p><strong>Motion readings.</strong> Live steps, distance, flights and whether you're walking, running, cycling or still are kept in memory. For distance alerts, Move also saves how many miles or kilometres it has announced today, so it doesn't repeat one.</p>
+      <p><strong>Apple Health import.</strong> If you use it, Move copies the Health records you choose into a private archive on your iPhone. Depending on what you allow, this can include medical records, heart and sleep data, and workout routes with their locations. The archive is readable only while your iPhone is unlocked, is excluded from backups, and never leaves the phone.</p>
+
+      <h2>Permissions, and why</h2>
+      <p><strong>Apple Health, read only.</strong> Steps, walking and running distance, cycling distance, flights climbed, active energy and workouts, to draw the dial and the charts. The request also lists workout routes, which only Apple Health import reads. Move never writes to Health. The watch asks for the same, without routes, from the watch's own Health data. Apple Health import asks separately for whatever you choose to copy.</p>
+      <p><strong>Location, while using the app.</strong> One rough fix each time you open Move, for sunrise and sunset. Then it stops. Move never uses location in the background.</p>
+      <p><strong>Motion &amp; Fitness.</strong> For live steps from the iPhone's pedometer, distance alerts and the walk on the Lock Screen.</p>
+      <p><strong>Notifications.</strong> For an alert at every mile or kilometre. Alerts are created on your iPhone; there are no push notifications.</p>
+      <p><strong>Live Activities.</strong> To show a walk's distance on the Lock Screen while it's under way. They're updated by the app on your iPhone, not from a server.</p>
+
+      <h2>Connections</h2>
+      <p>Move makes no internet connections of its own. It works with Apple's frameworks on your devices, such as HealthKit, Core Motion and Core Location, and talks to your paired Apple Watch through WatchConnectivity, Apple's link between the two. It has no server, account, analytics, advertising or crash reporting.</p>
+
+      <h2>Third-party code</h2>
+      <p>None. Move uses only Apple's frameworks: no third-party libraries, SDKs, analytics or advertising code.</p>
 
       <h2>Information that leaves your device</h2>
-      <p><strong>Maps (Apple).</strong> Where you walked draws its map with Apple's MapKit, which loads map data for the area on screen from Apple. Like any map, Apple receives your device's IP address and the area requested; your recorded path is drawn on your phone and is not sent. Apple handles these requests under the <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps privacy notice</a> and <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
-      <p>Nothing else leaves your device. Move contains no third-party analytics, advertising or tracking code, uses no third-party code that collects data, and does not share or sell any information.</p>
+      <p>Only this, from your iPhone to your paired Apple Watch: your daily goals, your distance unit, the measure the total shows, and your rough location, so the watch shows the same goal and the same daylight. Nothing goes from the watch to the phone, and no Health readings go either way. I never receive any of it.</p>
+      <p>If you back up your iPhone to iCloud or a computer, the backup includes Move's settings and rough location, as it does other apps' data. Apple handles iCloud backups under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
 
-      <h2>Children</h2>
-      <p>Move doesn't knowingly collect personal information from anyone, including children.</p>
+      <h2>This website</h2>
+      <p>This website has no cookies, analytics or ads, and loads nothing from other sites. It's hosted by GitHub Pages, so, as with any website, your browser's IP address reaches GitHub. If you choose the light or dark theme, your browser remembers the choice. It isn't sent anywhere.</p>
 
       <h2>Deleting your information</h2>
-      <p>Everything Move stores is on your devices. Path recording deletes recorded paths, Delete imported data removes the Health import, and deleting the app removes everything else, along with its widget. Health keeps its own records; what Move may read is changed in the Health app, under your picture, then Apps, then Move. You can also turn off location and Motion &amp; Fitness access at any time in the Settings app.</p>
+      <p>Delete imported data, in Apple Health import, removes the imported copy. Deleting Move from your iPhone or Apple Watch removes everything it stored there. Health keeps its own records: to change what Move may read, open the Health app, tap your picture, then Apps, then Move. Location, Motion &amp; Fitness and notifications can be turned off in the Settings app.</p>
 
       <h2>Changes</h2>
       <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
 
       <h2>Contact</h2>
-      <p>Questions about this policy: email <a href="mailto:cmahlke@gmail.com?subject=Move%20privacy">cmahlke@gmail.com</a>.</p>
+      <p>Questions about this policy: <a href="https://github.com/ChrisMahlke/move/issues/new/choose">open an issue on GitHub</a>. Issues are public and need a free GitHub account, so leave out personal details, including your health figures.</p>
     </article>
   </main>
 
@@ -87,7 +94,7 @@
         <a href="../support/">Support</a>
         <a href="./">Privacy</a>
         <a href="../license/">License</a>
-        <span class="store-link">App Store · Soon</span>
+        <span class="store-link">Coming soon to the App Store</span>
       </nav>
     </footer>
   </div>

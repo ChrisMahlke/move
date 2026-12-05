@@ -1,12 +1,12 @@
 /*
   Move website, laid out like the layout-template design: the app's charcoal canvas,
   or a pale paper in the light theme, ruled with faint vertical guidelines; thin
-  uppercase Google Sans headlines; small monospaced index labels; hairline panels;
-  and the app's gold for what you can act on.
+  uppercase headlines in the device's own system font; small monospaced index labels;
+  hairline panels; and the app's gold for what you can act on.
 
-  Google Sans Flex comes from Google Fonts for the thin weights; Google Sans itself
-  starts at 400. The theme follows the device until the switcher in the header picks
-  one (theme.js). On the About page, gallery.js opens a screenshot larger.
+  Nothing is loaded from other sites. The theme follows the device until the switcher
+  in the header picks one (theme.js). On the About page, gallery.js opens a screenshot
+  larger.
 */
 
 :root {
@@ -25,7 +25,7 @@
   --accent-hover: #e2c25a;
   --accent-muted: rgba(212, 175, 55, 0.14);
   --on-accent: #191c22;
-  --sans: "Google Sans Flex", "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   color-scheme: dark;
 }
@@ -477,7 +477,7 @@ a.store:hover { border-color: var(--accent-hover); background: var(--accent-hove
   height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: 50% 14%;
+  object-position: 50% 82%;
   border-radius: 8px;
 }
 .visual .note { margin: 0; color: var(--status); font: 400 11px/1.6 var(--mono); }
@@ -542,9 +542,9 @@ a.store:hover { border-color: var(--accent-hover); background: var(--accent-hove
   padding: 0;
   list-style: none;
 }
+.shots.watch { grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 640px) { .shots.phone { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; } }
 @media (min-width: 640px) { .shots.watch { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
-.shots.watch { grid-template-columns: minmax(0, 1fr); }
 
 .shot {
   display: flex;
@@ -687,6 +687,8 @@ html:has(.lightbox[open]) { overflow: hidden; }
   cursor: pointer;
 }
 .lb-nav:hover { color: #d4af37; }
+/* The lightbox is dark in both themes, so its focus ring keeps the bright gold. */
+.lightbox :focus-visible { outline-color: #d4af37; }
 .lb-sub { min-width: 0; color: rgba(255, 255, 255, 0.78); font-size: 11px; text-align: center; }
 
 /* Platforms and languages, side by side. */

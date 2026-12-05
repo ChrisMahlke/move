@@ -1,0 +1,36 @@
+name: Report a problem
+description: Something in Move isn't working, or shows the wrong thing.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public, so leave out personal details, including your health figures and where you live. Screenshots help, but crop or cover any figures you'd rather not share.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what Move showed, and what you expected to see.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Today's dial
+        - The week, month or year
+        - Daily goal
+        - Distance alerts or the Live Activity
+        - Lock Screen widget
+        - Apple Watch app or complication
+        - Apple Health import
+        - Somewhere else
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and system version
+      placeholder: iPhone 16 Pro, iOS 26.1
+    validations:
+      required: true

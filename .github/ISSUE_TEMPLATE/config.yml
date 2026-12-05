@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support page
+    url: https://chrismahlke.github.io/move/support/
+    about: Answers to common questions, and what Move needs.
+  - name: Privacy policy
+    url: https://chrismahlke.github.io/move/privacy/
+    about: What Move stores, where, and what leaves your device.
